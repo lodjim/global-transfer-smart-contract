@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Hardhat build artifacts
+artifacts/
+cache/
+typechain-types/
+
+# Test coverage
+coverage/
+coverage.json
+
+# Environment variables — NEVER commit the real .env
+.env
+.env.example
+# Deployment outputs
+deployed-addresses.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code local settings
+.claude/
